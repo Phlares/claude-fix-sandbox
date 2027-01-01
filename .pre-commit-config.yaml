@@ -20,7 +20,7 @@ repos:
         entry: gitleaks git --redact --verbose
         stages: [manual]
   - repo: https://github.com/oxc-project/mirrors-oxlint
-    rev: 092bf9c55e3f53ebe8a4729b28258b7fcf9adaf0  # frozen: v1.95.0
+    rev: a87ebfe990c05584bc1b7be2b2aea1aaf5b9fc65  # frozen: v1.100.0
     hooks:
       - id: oxlint
         args:
